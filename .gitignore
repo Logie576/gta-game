@@ -1,0 +1,6 @@
+/.godot/
+/builds/*
+!/builds/README.md
+*.blend1
+__pycache__/
+/.sconsign.dblite
